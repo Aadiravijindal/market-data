@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-02T17:49:23+00:00",
+ "generated_utc": "2026-12-03T21:47:36+00:00",
  "tickers": 140,
  "updated": 138,
  "failed": [
-  "GLD",
-  "ROG.SW"
+  "ROG.SW",
+  "^AXJO"
  ]
 }
