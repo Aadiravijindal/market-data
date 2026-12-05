@@ -1,8 +1,9 @@
 {
- "generated_utc": "2026-12-04T11:15:00+00:00",
+ "generated_utc": "2026-12-05T03:48:19+00:00",
  "tickers": 140,
- "updated": 139,
+ "updated": 138,
  "failed": [
+  "ORCL",
   "ROG.SW"
  ]
 }
